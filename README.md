@@ -1,6 +1,8 @@
 # todolist_app_v1
 
 A new Flutter project.
+Chrisustomus Boimau
+Aletta
 
 ## Getting Started
 
