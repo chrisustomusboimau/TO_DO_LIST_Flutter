@@ -2,7 +2,7 @@
 
 A new Flutter project.
 Chrisustomus Boimau
-Aletta
+Aletta Theawugo
 
 ## Getting Started
 
